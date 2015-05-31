@@ -5,6 +5,11 @@ The core classes are TableCanvas and TableModel. You will likely want to access 
     from tkintertable.Tables import TableCanvas
     from tkintertable.TableModels import TableModel
 
+or
+
+    import tkintertable
+    from tkintertable import TableModel, TableCanvas
+
 ### Create tables
 
 To create a table, you typically create a frame in your applications GUI and provide this to the table constructor. Note that the createTableFrame method is used to add the table to the parent frame, so avoid using the pack or grid methods.
