@@ -95,7 +95,7 @@ table.deleteRows(range(0,2))
 Simply get a handle on the table model dict and alter the data attribute (a dictionary) directly, then redraw the table.
 ```
 data = table.model.data
-cols = table.columnNames #get the current columns
+cols = table.model.columnNames #get the current columns
 data[row][col] = value #use row and column names, not cell coordinates
 table.model.setValueAt(value,rowindex,colindex) ##use cell coords
 table.redrawTable()
