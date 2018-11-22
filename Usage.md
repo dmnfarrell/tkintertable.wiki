@@ -115,7 +115,7 @@ You can hide the row header by setting rowheaderwidth=0.
 ```
 
 ### Selecting rows
-On events (e.g.) a button click, you can select a new row with `table.setSelectedRow(row_number)`. Row numbers of a TableCanvas are 0-indexed, so the first row is row 0. To deselect all rows, you can use `table.setSelectedRow(-1)`.
+On events (e.g.) a button click, you can select a new row with `table.setSelectedRow(row_number)`. Row numbers of a TableCanvas are 0-indexed, so the first row is row 0. To deselect/not select any row, you can use `table.setSelectedRow(-1)`.
 
 ### Set preferences
 Preferences for the table can be set on the constructor method, for example:
