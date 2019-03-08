@@ -86,8 +86,10 @@ table.addRow(keyname, label='abc')
 #same as above with dict as column data
 table.addRow(keyname, **{'label'='abc'})
 table.addColumn(colname)
-#delete rows
+#delete Rows
 table.deleteRows(range(0,2))
+#delete Column
+table.deleteColumn(colIndex)
 ```
 
 ### Change data in individual cells
