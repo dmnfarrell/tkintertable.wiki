@@ -30,6 +30,16 @@ We can also create a model from some data, then use that model to initiate the t
 model = TableModel()
 table = TableCanvas(frame, model=model)
 ```
+### Constructor options
+
+You can pass the following arguments to the TableCanvas constructor:
+
+```
+table = TableCanvas(frame, model,
+			cellwidth=60, cellbackgr='#e3f698',
+			thefont=('Arial',12),rowheight=18, rowheaderwidth=30,
+			rowselectedcolor='yellow', editable=True)
+```
 
 ### Update the table
 
