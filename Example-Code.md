@@ -1,6 +1,6 @@
 ## This is a test example that shows how to use the table.
 
-```
+``` python
 from tkintertable import TableCanvas, TableModel
 from tkinter import *
 import random
