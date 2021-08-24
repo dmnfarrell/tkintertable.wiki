@@ -38,7 +38,7 @@ You can pass the following arguments to the TableCanvas constructor:
 table = TableCanvas(frame, model,
 			cellwidth=60, cellbackgr='#e3f698',
 			thefont=('Arial',12),rowheight=18, rowheaderwidth=30,
-			rowselectedcolor='yellow', editable=True)
+			rowselectedcolor='yellow', read_only=False)
 ```
 
 ### Update the table
